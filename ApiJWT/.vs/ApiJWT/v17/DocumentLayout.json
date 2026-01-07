@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\API_REST_CON_JWT\\ApiJWT\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{616D66C1-3443-46FE-92A5-A5CE7B951ECE}|ApiJWT\\ApiJWT.csproj|c:\\users\\tomas\\downloads\\ejerciciosdeprogramacion\\api_rest_con_jwt\\apijwt\\apijwt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{616D66C1-3443-46FE-92A5-A5CE7B951ECE}|ApiJWT\\ApiJWT.csproj|solutionrelative:apijwt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{616D66C1-3443-46FE-92A5-A5CE7B951ECE}|ApiJWT\\ApiJWT.csproj|c:\\users\\tomas\\downloads\\ejerciciosdeprogramacion\\api_rest_con_jwt\\apijwt\\apijwt\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{616D66C1-3443-46FE-92A5-A5CE7B951ECE}|ApiJWT\\ApiJWT.csproj|solutionrelative:apijwt\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -38,11 +42,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\API_REST_CON_JWT\\ApiJWT\\ApiJWT\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiJWT\\appsettings.json",
+              "ToolTip": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\API_REST_CON_JWT\\ApiJWT\\ApiJWT\\appsettings.json",
+              "RelativeToolTip": "ApiJWT\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-05T18:26:40.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "AutorizacionRequest.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\API_REST_CON_JWT\\ApiJWT\\ApiJWT\\Models\\Custom\\AutorizacionRequest.cs",
               "RelativeDocumentMoniker": "ApiJWT\\Models\\Custom\\AutorizacionRequest.cs",
@@ -50,25 +67,23 @@
               "RelativeToolTip": "ApiJWT\\Models\\Custom\\AutorizacionRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T22:54:36.108Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-04T22:54:36.108Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "UsuarioController.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\API_REST_CON_JWT\\ApiJWT\\ApiJWT\\Controllers\\UsuarioController.cs",
               "RelativeDocumentMoniker": "ApiJWT\\Controllers\\UsuarioController.cs",
               "ToolTip": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\API_REST_CON_JWT\\ApiJWT\\ApiJWT\\Controllers\\UsuarioController.cs",
               "RelativeToolTip": "ApiJWT\\Controllers\\UsuarioController.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAASwDoAAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T22:52:07.758Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-04T22:52:07.758Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "RefreshTokenRequest.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\API_REST_CON_JWT\\ApiJWT\\ApiJWT\\Models\\Custom\\RefreshTokenRequest.cs",
               "RelativeDocumentMoniker": "ApiJWT\\Models\\Custom\\RefreshTokenRequest.cs",
@@ -76,12 +91,11 @@
               "RelativeToolTip": "ApiJWT\\Models\\Custom\\RefreshTokenRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T22:39:46.894Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-04T22:39:46.894Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "HistorialRefreshToken.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\API_REST_CON_JWT\\ApiJWT\\ApiJWT\\Models\\HistorialRefreshToken.cs",
               "RelativeDocumentMoniker": "ApiJWT\\Models\\HistorialRefreshToken.cs",
@@ -89,12 +103,11 @@
               "RelativeToolTip": "ApiJWT\\Models\\HistorialRefreshToken.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T22:39:14.721Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-04T22:39:14.721Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "AutorizacionServiceImpl.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\API_REST_CON_JWT\\ApiJWT\\ApiJWT\\Services\\Implementaciones\\AutorizacionServiceImpl.cs",
               "RelativeDocumentMoniker": "ApiJWT\\Services\\Implementaciones\\AutorizacionServiceImpl.cs",
@@ -102,12 +115,11 @@
               "RelativeToolTip": "ApiJWT\\Services\\Implementaciones\\AutorizacionServiceImpl.cs",
               "ViewState": "AgIAAHoAAAAAAAAAAAAAAFIAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T04:57:07.747Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-04T04:57:07.747Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "AutorizacionResponse.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\API_REST_CON_JWT\\ApiJWT\\ApiJWT\\Models\\Custom\\AutorizacionResponse.cs",
               "RelativeDocumentMoniker": "ApiJWT\\Models\\Custom\\AutorizacionResponse.cs",
@@ -115,12 +127,11 @@
               "RelativeToolTip": "ApiJWT\\Models\\Custom\\AutorizacionResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T22:29:39.795Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-04T22:29:39.795Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "IAutorizacionService.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\API_REST_CON_JWT\\ApiJWT\\ApiJWT\\Services\\IAutorizacionService.cs",
               "RelativeDocumentMoniker": "ApiJWT\\Services\\IAutorizacionService.cs",
@@ -128,8 +139,11 @@
               "RelativeToolTip": "ApiJWT\\Services\\IAutorizacionService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-04T04:19:30.374Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-04T04:19:30.374Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
             }
           ]
         }
